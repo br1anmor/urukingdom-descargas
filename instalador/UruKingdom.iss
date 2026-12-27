@@ -30,6 +30,7 @@ MinVersion=10.0
 Compression=lzma2
 SolidCompression=yes
 WizardStyle=modern
+SetupIconFile=icono.ico
 UninstallDisplayIcon={app}\{#Exe}
 OutputDir=salida
 OutputBaseFilename=UruKingdomSurvivor-Setup
