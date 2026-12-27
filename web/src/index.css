@@ -1,0 +1,77 @@
+@import 'tailwindcss';
+
+/* Colores tomados del tema del juego (ui/theme.tres). */
+@theme {
+  --color-night: #0b0607;
+  --color-panel: #170d0e;
+  --color-blood: #731212;
+  --color-bronze: #9e7a33;
+  --color-gold: #f2cc6b;
+  --color-ember: #ff8a24;
+  --color-parchment: #fff2db;
+  --font-title: 'Alagard', Georgia, serif;
+}
+
+@font-face {
+  font-family: 'Alagard';
+  src: url('/font/alagard_es.ttf') format('truetype');
+  font-display: swap;
+}
+
+body {
+  @apply overflow-x-hidden bg-night font-sans text-parchment antialiased;
+}
+
+a:focus-visible {
+  @apply outline-2 outline-offset-4 outline-gold;
+}
+
+.logo {
+  @apply relative block drop-shadow-[0_12px_32px_rgb(0_0_0/0.9)];
+  animation: float 6s ease-in-out infinite;
+}
+
+.shine {
+  @apply pointer-events-none absolute inset-0;
+  background: linear-gradient(105deg, transparent 42%, rgb(255 255 255 / 0.85) 50%, transparent 58%) 150% 0 / 300% 100% no-repeat;
+  mask-size: 100% 100%;
+  animation: shine 5s ease-in-out 1.6s infinite;
+}
+
+@keyframes float {
+  50% {
+    translate: 0 -10px;
+  }
+}
+
+@keyframes shine {
+  0% {
+    background-position: 100% 0;
+  }
+  35%,
+  100% {
+    background-position: 0% 0;
+  }
+}
+
+.download {
+  @apply inline-flex items-center gap-3 rounded-lg border-2 border-gold bg-blood px-12 py-4 font-title text-3xl text-parchment transition-transform hover:scale-105 active:scale-95;
+  animation: pulse-glow 2.4s ease-in-out infinite;
+}
+
+@keyframes pulse-glow {
+  50% {
+    box-shadow: 0 0 44px 6px rgb(255 138 36 / 0.55);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .logo,
+  .download {
+    animation: none;
+  }
+
+  .shine {
+    display: none;
+  }
+}
