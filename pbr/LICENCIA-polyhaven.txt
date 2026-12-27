@@ -1,0 +1,4 @@
+Texturas y modelos de Poly Haven (https://polyhaven.com), licencia CC0 1.0 (dominio público).
+medieval_blocks_02, castle_wall_slates, large_castle_door, large_iron_gate, snow_02, snow_field_aerial,
+cobblestone_floor_001, gothic_statue, wooden_lantern_01, boulder_01, fir_sapling_medium. Descargados el 2026-12-25 a 2K.
+abetos.glb es una versión aligerada de fir_sapling_medium hecha con arte/aligerar_abetos.py.
